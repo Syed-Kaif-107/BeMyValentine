@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>💕 Be My Valentine? 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Dancing+Script:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Animated Background -->
+    <div class="background-layer">
+      <div class="gradient-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+      <div class="floating-hearts" id="floatingHearts"></div>
+      <div class="sparkles" id="sparkles"></div>
+    </div>
+
+    <!-- Main Proposal Screen -->
+    <div class="fullscreen-container" id="mainContainer">
+      <div class="content-wrapper">
+        <!-- Animated Heart Icon -->
+        <div class="heart-icon">
+          <svg viewBox="0 0 100 100" class="heart-svg">
+            <defs>
+              <linearGradient
+                id="heartGradient"
+                x1="0%"
+                y1="0%"
+                x2="100%"
+                y2="100%"
+              >
+                <stop offset="0%" style="stop-color: #ff6b9d" />
+                <stop offset="50%" style="stop-color: #ff4d6d" />
+                <stop offset="100%" style="stop-color: #c9184a" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M50,88 C20,60 5,40 5,25 C5,10 20,0 35,0 C42,0 50,5 50,15 C50,5 58,0 65,0 C80,0 95,10 95,25 C95,40 80,60 50,88 Z"
+              fill="url(#heartGradient)"
+              class="heart-path"
+            />
+          </svg>
+        </div>
+
+        <h1 class="main-title">
+          <span class="title-line"
+            ><span class="name-highlight"><!--[name of your Valentine]--></span>
+            Will You Be</span
+          >
+          <span class="title-line highlight">My Valentine?</span>
+        </h1>
+
+        <p class="subtitle" id="subtitle">
+          <span class="emoji">💖</span> I've been waiting to ask you this
+          <span class="emoji">💖</span>
+        </p>
+
+        <div class="buttons-container">
+          <button id="yesBtn" class="btn btn-yes">
+            <span class="btn-text">Yes, I'd love to!</span>
+            <span class="btn-icon">�</span>
+          </button>
+          <button id="noBtn" class="btn btn-no">
+            <span class="btn-text">No...</span>
+            <span class="btn-icon">😢</span>
+          </button>
+        </div>
+
+        <p class="joke-text hidden" id="jokeText"></p>
+      </div>
+    </div>
+
+    <!-- Success Screen -->
+    <div
+      class="fullscreen-container success-screen hidden"
+      id="successContainer"
+    >
+      <div class="content-wrapper">
+        <div class="success-hearts" id="successHearts"></div>
+
+        <div class="success-icon">
+          <div class="double-heart">
+            <svg viewBox="0 0 120 100" class="heart-duo">
+              <path
+                d="M35,80 C15,55 0,40 0,25 C0,10 12,0 25,0 C32,0 35,5 35,12 C35,5 38,0 45,0 C58,0 70,10 70,25 C70,40 55,55 35,80 Z"
+                fill="#ff4d6d"
+                class="heart-left"
+              />
+              <path
+                d="M85,80 C65,55 50,40 50,25 C50,10 62,0 75,0 C82,0 85,5 85,12 C85,5 88,0 95,0 C108,0 120,10 120,25 C120,40 105,55 85,80 Z"
+                fill="#ff6b9d"
+                class="heart-right"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <h1 class="success-title">
+          <span>Yay!</span>
+          <span class="heart-beat">❤️</span>
+        </h1>
+
+        <p class="success-message">I'm the happiest person ever!</p>
+        <p class="success-submessage">
+          Can't wait to spend Valentine's Day with you! 💕
+        </p>
+
+        <div class="celebration-emojis">
+          <span>🎉</span><span>💝</span><span>✨</span><span>🌹</span
+          ><span>💖</span>
+        </div>
+      </div>
+
+      <div class="confetti-container" id="confetti"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
